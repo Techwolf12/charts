@@ -1,9 +1,9 @@
 dependencies:
 - name: postgres
   repository: https://groundhog2k.github.io/helm-charts/
-  version: 1.6.8
+  version: 1.6.10
 - name: valkey
   repository: https://groundhog2k.github.io/helm-charts/
   version: 2.3.5
-digest: sha256:79a1374232d8a64d196a5ddb2d7bbf9e9fe5911f08209435881544de1288e29f
-generated: "2026-10-30T12:45:55.154794777Z"
+digest: sha256:c68387548bd5dc6d3adb7c727a4a2a3aa63cf9e3c5d0676a41efd265fe401b02
+generated: "2026-11-23T11:45:51.821792515Z"
