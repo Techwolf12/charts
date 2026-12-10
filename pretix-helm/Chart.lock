@@ -4,6 +4,6 @@ dependencies:
   version: 1.6.8
 - name: valkey
   repository: https://groundhog2k.github.io/helm-charts/
-  version: 2.3.5
-digest: sha256:79a1374232d8a64d196a5ddb2d7bbf9e9fe5911f08209435881544de1288e29f
-generated: "2026-10-30T12:45:55.154794777Z"
+  version: 2.4.4
+digest: sha256:54ddc8df68e6d2cfc0a2f2b1b5eba362b59eaea218158ba09a449e99bb46c2e5
+generated: "2026-12-10T23:34:38.248601978Z"
